@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eternis Project — Premium RP Community</title>
+    <meta name="description" content="Лучшее ролевое сообщество в Garry's Mod">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <div id="particles-js"></div>
+    <div class="noise-overlay"></div>
+    
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-glow"></div>
+                <img src="assets/images/logo.png" alt="Eternis" class="logo-img" onerror="this.parentElement.querySelector('.logo-fallback').style.display='flex'">
+                <div class="logo-fallback">
+                    <span class="logo-initials">EP</span>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-main">ETERNIS</span>
+                    <span class="logo-sub">PROJECT</span>
+                </div>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#" class="nav-link active" data-section="home">Главная</a></li>
+                <li><a href="#forums" class="nav-link" data-section="forums">Форум</a></li>
+                <li><a href="#servers" class="nav-link" data-section="servers">Серверы</a></li>
+                <li><a href="#team" class="nav-link" data-section="team">Команда</a></li>
+                <li><a href="#faq" class="nav-link" data-section="faq">FAQ</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <div class="server-status" id="server-status">
+                    <span class="status-dot"></span>
+                    <span class="status-label">Сервер</span>
+                    <span class="status-value">Онлайн</span>
+                    <span class="player-count">0<span class="separator">/</span>128</span>
+                </div>
+                <button class="btn btn-glow" id="login-btn">
+                    <i class="fas fa-user-astronaut"></i>
+                    <span>Войти</span>
+                </button>
+                <button class="btn btn-ghost mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <div class="navbar-glow"></div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-bg-gradient"></div>
+        <div class="hero-orb orb-1"></div>
+        <div class="hero-orb orb-2"></div>
+        
+        <div class="container hero-content">
+            <div class="hero-badge animate-fade-in">
+                <span class="badge-icon"><i class="fas fa-crown"></i></span>
+                <span class="badge-text">Premium RP Community</span>
+                <span class="badge-glow"></span>
+            </div>
+            
+            <h1 class="hero-title animate-fade-in-up">
+                <span class="title-line">Добро пожаловать в</span>
+                <span class="title-gradient">Eternis Project</span>
+            </h1>
+            
+            <p class="hero-subtitle animate-fade-in-up delay-1">
+                Погрузитесь в мир глубокого ролевого процесса. 
+                Уникальные механики, активное сообщество и бесконечные возможности для творчества.
+            </p>
+            
+            <div class="hero-cta animate-fade-in-up delay-2">
+                <a href="#" class="btn btn-primary btn-lg btn-icon">
+                    <i class="fas fa-play-circle"></i>
+                    <span>Начать игру</span>
+                    <span class="btn-glow"></span>
+                </a>
+                <a href="#" class="btn btn-secondary btn-lg btn-icon">
+                    <i class="fab fa-discord"></i>
+                    <span>Discord</span>
+                </a>
+                <button class="btn btn-ghost btn-lg" id="copy-ip-btn">
+                    <i class="fas fa-copy"></i>
+                    <span>Скопировать IP</span>
+                </button>
+            </div>
+            
+            <div class="hero-stats animate-fade-in-up delay-3">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="0">0</span>
+                    <span class="stat-label">Игроков</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="0">0</span>
+                    <span class="stat-label">Тем на форуме</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="99.9">0</span>
+                    <span class="stat-label">% Uptime</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll-indicator">
+            <span class="scroll-mouse"></span>
+            <span class="scroll-text">Прокрутите вниз</span>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="announcements section" id="announcements">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-title-wrapper">
+                        <span class="section-tag">Новости</span>
+                        <h2 class="section-title">Последние обновления</h2>
+                    </div>
+                    <a href="#" class="view-all-link">
+                        <span>Все новости</span>
+                        <i class="fas fa-arrow-right-long"></i>
+                    </a>
+                </div>
+                
+                <div class="announcements-grid">
+                    <article class="announcement-card featured reveal">
+                        <div class="card-glow"></div>
+                        <div class="announcement-badge">
+                            <i class="fas fa-bolt"></i>
+                            <span>Обновление</span>
+                        </div>
+                        <div class="announcement-content">
+                            <time class="announcement-date" datetime="2025-01-15">
+                                <i class="far fa-calendar"></i>15 Января 2025
+                            </time>
+                            <h3 class="announcement-title">Глобальное обновление сервера v2.5</h3>
+                            <p class="announcement-excerpt">
+                                Крупнейшее обновление в истории проекта: новые карты, улучшенная 
+                                система ролевой игры, оптимизация и эксклюзивные возможности для игроков.
+                            </p>
+                            <div class="announcement-footer">
+                                <a href="#" class="read-more">Читать полностью <i class="fas fa-arrow-right"></i></a>
+                                <div class="announcement-meta">
+                                    <span><i class="far fa-eye"></i>1.2k</span>
+                                    <span><i class="far fa-comment"></i>89</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="announcement-card reveal delay-1">
+                        <div class="card-glow"></div>
+                        <div class="announcement-badge badge-news">
+                            <i class="fas fa-newspaper"></i>
+                            <span>Новость</span>
+                        </div>
+                        <div class="announcement-content">
+                            <time class="announcement-date" datetime="2025-01-12">12 Января 2025</time>
+                            <h3 class="announcement-title">Набор в команду проекта открыт</h3>
+                            <p class="announcement-excerpt">
+                                Ищем талантливых модераторов, разработчиков и строителей карт. 
+                                Присоединяйтесь к созданию лучшего сообщества!
+                            </p>
+                            <div class="announcement-footer">
+                                <a href="#" class="read-more">Подробнее <i class="fas fa-arrow-right"></i></a>
+                                <div class="announcement-meta">
+                                    <span><i class="far fa-eye"></i>856</span>
+                                    <span><i class="far fa-comment"></i>45</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="announcement-card reveal delay-2">
+                        <div class="card-glow"></div>
+                        <div class="announcement-badge badge-event">
+                            <i class="fas fa-gift"></i>
+                            <span>Событие</span>
+                        </div>
+                        <div class="announcement-content">
+                            <time class="announcement-date" datetime="2025-01-10">10 Января 2025</time>
+                            <h3 class="announcement-title">Еженедельное ивент-мероприятие</h3>
+                            <p class="announcement-excerpt">
+                                Крупное событие с ценными призами: эксклюзивные скины, привилегии 
+                                и внутриигровая валюта для победителей.
+                            </p>
+                            <div class="announcement-footer">
+                                <a href="#" class="read-more">Регистрация <i class="fas fa-arrow-right"></i></a>
+                                <div class="announcement-meta">
+                                    <span><i class="far fa-eye"></i>2.1k</span>
+                                    <span><i class="far fa-comment"></i>156</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="forums-section section" id="forums">
+            <div class="container">
+                <div class="content-layout">
+                    <div class="forum-categories">
+                        <div class="section-header">
+                            <div class="section-title-wrapper">
+                                <span class="section-tag">Форум</span>
+                                <h2 class="section-title">Разделы сообщества</h2>
+                            </div>
+                        </div>
+
+                        <div class="categories-grid">
+                            <a href="#" class="category-card reveal">
+                                <div class="category-icon">
+                                    <i class="fas fa-comments"></i>
+                                    <span class="icon-glow"></span>
+                                </div>
+                                <div class="category-content">
+                                    <h3>Обсуждение сервера</h3>
+                                    <p>Общие темы, предложения и обсуждения игрового процесса</p>
+                                    <div class="category-stats">
+                                        <span><i class="fas fa-folder"></i>156 тем</span>
+                                        <span><i class="fas fa-message"></i>2.3k сообщений</span>
+                                    </div>
+                                </div>
+                                <div class="category-arrow">
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </a>
+
+                            <a href="#" class="category-card reveal delay-1">
+                                <div class="category-icon">
+                                    <i class="fas fa-headset"></i>
+                                    <span class="icon-glow"></span>
+                                </div>
+                                <div class="category-content">
+                                    <h3>Техподдержка</h3>
+                                    <p>Помощь с подключением, баги и технические вопросы</p>
+                                    <div class="category-stats">
+                                        <span><i class="fas fa-folder"></i>89 тем</span>
+                                        <span><i class="fas fa-message"></i>1.2k сообщений</span>
+                                    </div>
+                                </div>
+                                <div class="category-arrow">
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </a>
+
+                            <a href="#" class="category-card reveal delay-2">
+                                <div class="category-icon">
+                                    <i class="fas fa-book-open"></i>
+                                    <span class="icon-glow"></span>
+                                </div>
+                                <div class="category-content">
+                                    <h3>Истории персонажей</h3>
+                                    <p>Ролевые истории, биографии и творчество участников</p>
+                                    <div class="category-stats">
+                                        <span><i class="fas fa-folder"></i>234 тем</span>
+                                        <span><i class="fas fa-message"></i>3.9k сообщений</span>
+                                    </div>
+                                </div>
+                                <div class="category-arrow">
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </a>
+
+                            <a href="#" class="category-card reveal delay-3">
+                                <div class="category-icon">
+                                    <i class="fas fa-gavel"></i>
+                                    <span class="icon-glow"></span>
+                                </div>
+                                <div class="category-content">
+                                    <h3>Заявки и жалобы</h3>
+                                    <p>Подача заявок на должности и жалоб на игроков</p>
+                                    <div class="category-stats">
+                                        <span><i class="fas fa-folder"></i>67 тем</span>
+                                        <span><i class="fas fa-message"></i>892 сообщений</span>
+                                    </div>
+                                </div>
+                                <div class="category-arrow">
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </a>
+
+                            <a href="#" class="category-card reveal delay-4">
+                                <div class="category-icon">
+                                    <i class="fas fa-store"></i>
+                                    <span class="icon-glow"></span>
+                                </div>
+                                <div class="category-content">
+                                    <h3>Магазин и донат</h3>
+                                    <p>Информация о привилегиях, покупках и акциях</p>
+                                    <div class="category-stats">
+                                        <span><i class="fas fa-folder"></i>45 тем</span>
+                                        <span><i class="fas fa-message"></i>567 сообщений</span>
+                                    </div>
+                                </div>
+                                <div class="category-arrow">
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </a>
+
+                            <a href="#" class="category-card reveal delay-5">
+                                <div class="category-icon">
+                                    <i class="fas fa-users"></i>
+                                    <span class="icon-glow"></span>
+                                </div>
+                                <div class="category-content">
+                                    <h3>Кланы и организации</h3>
+                                    <p>Создание и управление игровыми организациями</p>
+                                    <div class="category-stats">
+                                        <span><i class="fas fa-folder"></i>78 тем</span>
+                                        <span><i class="fas fa-message"></i>1.5k сообщений</span>
+                                    </div>
+                                </div>
+                                <div class="category-arrow">
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <aside class="sidebar">
+                        <div class="sidebar-widget reveal">
+                            <h3 class="widget-title">
+                                <i class="fas fa-users-viewfinder"></i>
+                                <span>Онлайн сейчас</span>
+                            </h3>
+                            <div class="player-list">
+                                <div class="player-item">
+                                    <div class="player-avatar">
+                                        <span class="avatar-initial">A</span>
+                                        <span class="avatar-status"></span>
+                                    </div>
+                                    <div class="player-info">
+                                        <span class="player-name">Forever</span>
+                                        <span class="player-activity">В игре • 1м</span>
+                                    </div>
+                                </div>
+                                <div class="player-item">
+                                    <div class="player-avatar">
+                                        <span class="avatar-initial">M</span>
+                                        <span class="avatar-status"></span>
+                                    </div>
+                                    <div class="player-info">
+                                        <span class="player-name">Swakazu</span>
+                                        <span class="player-activity">В игре • 15м</span>
+                                    </div>
+                            </div>
+                            <a href="#" class="widget-link">
+                                <span>Все игроки онлайн</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="sidebar-widget discord-widget reveal delay-2">
+                            <h3 class="widget-title">
+                                <i class="fab fa-discord"></i>
+                                <span>Discord</span>
+                            </h3>
+                            <div class="discord-content">
+                                <div class="discord-server">
+                                    <div class="discord-icon">
+                                        <i class="fab fa-discord"></i>
+                                    </div>
+                                    <div class="discord-info">
+                                        <span class="discord-name"> [🖤] Eternis Project</span>
+                                        <span class="discord-members">
+                                            <span class="online-dot"></span>
+                                            1,234 онлайн
+                                        </span>
+                                    </div>
+                                </div>
+                                <button class="btn btn-discord" onclick="showToast('success', 'Приглашение скопировано!')">
+                                    <i class="fab fa-discord"></i>
+                                    <span>Присоединиться</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-widget reveal delay-3">
+                            <h3 class="widget-title">
+                                <i class="fas fa-clock-rotate-left"></i>
+                                <span>Активные темы</span>
+                            </h3>
+                                </a>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="servers-section section" id="servers">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-title-wrapper">
+                        <span class="section-tag">Серверы</span>
+                        <h2 class="section-title">Наши игровые серверы</h2>
+                    </div>
+                </div>
+                
+                <div class="servers-grid">
+                    <div class="server-card online reveal">
+                        <div class="server-header">
+                            <div class="server-icon">
+                                <i class="fas fa-gamepad"></i>
+                                <span class="server-icon-glow"></span>
+                            </div>
+                            <div class="server-info">
+                                <h3 class="server-name">Eternis Server | Dev</h3>
+                                <span class="server-badge online">
+                                    <span class="badge-dot"></span>
+                                    Онлайн
+                                </span>
+                            </div>
+                        </div>
+                        
+                        <div class="server-details">
+                            <div class="server-detail">
+                                <i class="fas fa-map"></i>
+                                <span>gm_construct</span>
+                            </div>
+                            <div class="server-detail">
+                                <i class="fas fa-users"></i>
+                                <span>0/128 игроков</span>
+                            </div>
+                            <div class="server-detail">
+                                <i class="fas fa-bolt"></i>
+                                <span>22 tickrate</span>
+                            </div>
+                        </div>
+                        
+                        <div class="server-actions">
+                            <button class="btn btn-secondary btn-sm" disabled>
+                                <i class="fas fa-copy"></i>
+                                <span>IP</span>
+                            </button>
+                            <a href="#" class="btn btn-secondary btn-sm" style="opacity: 0.6; cursor: not-allowed;">
+                                <i class="fas fa-play"></i>
+                                <span>Подключиться</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-section section" id="team">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-title-wrapper">
+                        <span class="section-tag">Команда</span>
+                        <h2 class="section-title">Люди за проектом</h2>
+                    </div>
+                </div>
+                
+                <div class="team-grid">
+                    <div class="team-card reveal">
+                        <div class="team-avatar">
+                            <div class="avatar-ring"></div>
+                            <i class="fas fa-user-crown"></i>
+                            <span class="avatar-badge founder">★</span>
+                        </div>
+                        <div class="team-info">
+                            <h3 class="team-name">Swakazu</h3>
+                            <span class="team-role founder">Основатель</span>
+                            <p class="team-bio">Создатель и вдохновитель проекта. Отвечает за стратегию и развитие сообщества.</p>
+                            <div class="team-social">
+                                <a href="#" class="social-link" title="Discord"><i class="fab fa-discord"></i></a>
+                                <a href="#" class="social-link" title="VK"><i class="fab fa-vk"></i></a>
+                                <a href="#" class="social-link" title="Telegram"><i class="fab fa-telegram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card reveal delay-1">
+                        <div class="team-avatar">
+                            <div class="avatar-ring"></div>
+                            <i class="fas fa-user-shield"></i>
+                            <span class="avatar-badge admin">⚡</span>
+                        </div>
+                        <div class="team-info">
+                            <h3 class="team-name">Forever</h3>
+                            <span class="team-role admin">Со-владелец</span>
+                            <p class="team-bio">Создаёт уникальные скрипты и механики, которые делают наш сервер особенным.</p>
+                            <div class="team-social">
+                                <a href="#" class="social-link" title="Discord"><i class="fab fa-discord"></i></a>
+                                <a href="#" class="social-link" title="VK"><i class="fab fa-vk"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card reveal delay-2">
+                        <div class="team-avatar">
+                            <div class="avatar-ring"></div>
+                            <i class="fas fa-code"></i>
+                            <span class="avatar-badge dev">{ }</span>
+                        </div>
+                        <div class="team-info">
+                            <h3 class="team-name">Alfaniks</h3>
+                            <span class="team-role dev">Заместитель</span>
+                            <p class="team-bio">Дизайнер по серверу.</p>
+                            <div class="team-social">
+                                <a href="#" class="social-link" title="Discord"><i class="fab fa-discord"></i></a>
+                                <a href="#" class="social-link" title="GitHub"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-card reveal delay-3">
+                        <div class="team-avatar">
+                            <div class="avatar-ring"></div>
+                            <i class="fas fa-palette"></i>
+                            <span class="avatar-badge builder">✦</span>
+                        </div>
+                        <div class="team-info">
+                            <h3 class="team-name">Zokha</h3>
+                            <span class="team-role builder">Команда Проекта</span>
+                            <p class="team-bio">Создаёт атмосферные ивенты.</p>
+                            <div class="team-social">
+                                <a href="#" class="social-link" title="Discord"><i class="fab fa-discord"></i></a>
+                                <a href="#" class="social-link" title="Steam"><i class="fab fa-steam"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-cta">
+                    <p>Хотите присоединиться к команде?</p>
+                    <a href="#" class="btn btn-outline">
+                        <i class="fas fa-handshake"></i>
+                        <span>Подать заявку</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section section" id="faq">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-title-wrapper">
+                        <span class="section-tag">Помощь</span>
+                        <h2 class="section-title">Частые вопросы</h2>
+                    </div>
+                </div>
+                
+                <div class="faq-grid">
+                    <div class="faq-item reveal">
+                        <button class="faq-question">
+                            <span class="faq-text">Как начать играть на сервере?</span>
+                            <span class="faq-toggle">
+                                <i class="fas fa-plus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Установите Garry's Mod через Steam, затем откройте консоль (~) и введите: 
+                            <code>connect 185.123.45.67:27015</code>. Обязательно ознакомьтесь с правилами 
+                            в разделе форума перед началом игры.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal delay-1">
+                        <button class="faq-question">
+                            <span class="faq-text">Как получить привилегию?</span>
+                            <span class="faq-toggle">
+                                <i class="fas fa-plus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Привилегии доступны в нашем магазине доната. Используйте команду <code>!donate</code> 
+                            в игре или перейдите в раздел "Магазин" на форуме. Все покупки поддерживают развитие проекта.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal delay-2">
+                        <button class="faq-question">
+                            <span class="faq-text">Как подать жалобу?</span>
+                            <span class="faq-toggle">
+                                <i class="fas fa-plus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Создайте тему в разделе "Заявки и жалобы". Укажите ник нарушителя, время инцидента 
+                            и приложите доказательства (скриншоты или демо). Жалобы без доказательств не рассматриваются.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal delay-3">
+                        <button class="faq-question">
+                            <span class="faq-text">Можно ли создать организацию?</span>
+                            <span class="faq-toggle">
+                                <i class="fas fa-plus"></i>
+                            </span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Да! Подайте заявку в разделе "Кланы и организации". Опишите концепцию, цели, 
+                            требования к участникам и план развития. Наша команда рассмотрит вашу заявку в течение 48 часов.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-bg"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-main">ETERNIS</span>
+                        <span class="logo-sub">PROJECT</span>
+                    </div>
+                    <p class="footer-description">
+                        Премиальное сообщество для ценителей качественного ролевого процесса 
+                        в мире Garry's Mod. Присоединяйтесь и создавайте свою историю.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-btn" title="Discord"><i class="fab fa-discord"></i></a>
+                        <a href="#" class="social-btn" title="VK"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-btn" title="Telegram"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-btn" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-btn" title="Steam"><i class="fab fa-steam"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Навигация</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i>Главная</a></li>
+                        <li><a href="#forums"><i class="fas fa-chevron-right"></i>Форум</a></li>
+                        <li><a href="#servers"><i class="fas fa-chevron-right"></i>Серверы</a></li>
+                        <li><a href="#team"><i class="fas fa-chevron-right"></i>Команда</a></li>
+                        <li><a href="#faq"><i class="fas fa-chevron-right"></i>FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Документы</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i>Правила сервера</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i>Правила форума</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i>Конфиденциальность</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i>Условия использования</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-heading">Поддержка</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i>Техподдержка</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i>Подать жалобу</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i>Предложения</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i>Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2021-2025 Eternis Project. Все права защищены.</p>
+                <div class="footer-legal">
+                    <a href="#">Политика конфиденциальности</a>
+                    <span class="separator">•</span>
+                    <a href="#">Условия использования</a>
+                    <span class="separator">•</span>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toast-container"></div>
+    
+    <div class="modal-overlay" id="login-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Вход в аккаунт</h3>
+                <button class="modal-close" id="modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="auth-options">
+                    <button class="auth-btn steam">
+                        <i class="fab fa-steam"></i>
+                        <span>Войти через Steam</span>
+                    </button>
+                    <button class="auth-btn discord">
+                        <i class="fab fa-discord"></i>
+                        <span>Войти через Discord</span>
+                    </button>
+                </div>
+                <p class="auth-note">
+                    <i class="fas fa-info-circle"></i>
+                    Для доступа к форуму необходимо авторизоваться через один из поддерживаемых сервисов.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
